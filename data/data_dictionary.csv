@@ -1,0 +1,15 @@
+Field,Type,Description,Example,Nullable
+RecordID,Integer,Unique row identifier,1,No
+Date,Date,Production date,2026-01-01,No
+Shift,Text,Production shift,Day,No
+Line,Text,Production line,Line A,No
+Product,Text,Manufactured product category,NMC-1,No
+PlannedUnits,Integer,Planned production quantity,1020,No
+ActualUnits,Integer,Actual production quantity,945,No
+DowntimeMinutes,Integer,Production interruption time,62,No
+Defects,Integer,Units classified as defective,18,No
+EnergyKWh,Decimal,Energy consumed during the record period,684.2,No
+OperatorTeam,Text,Team responsible for the shift,Team North,No
+DowntimeCause,Text,Main recorded downtime category,Maintenance,No
+QualityStatus,Text,Simple quality classification,Pass,No
+Comment,Text,Short operational note,Maintenance affected output,Yes

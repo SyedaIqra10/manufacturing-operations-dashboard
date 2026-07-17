@@ -1,0 +1,66 @@
+// Manufacturing Operations Dashboard
+// Starter DAX measures
+// Update table and column names if your model uses different names.
+
+Total Planned Units =
+SUM(FactProduction[PlannedUnits])
+
+Total Actual Units =
+SUM(FactProduction[ActualUnits])
+
+Target Achievement % =
+DIVIDE(
+    [Total Actual Units],
+    [Total Planned Units]
+)
+
+Output Variance =
+[Total Actual Units] - [Total Planned Units]
+
+Total Downtime Minutes =
+SUM(FactProduction[DowntimeMinutes])
+
+Total Defects =
+SUM(FactProduction[Defects])
+
+Good Units =
+[Total Actual Units] - [Total Defects]
+
+Defect Rate =
+DIVIDE(
+    [Total Defects],
+    [Total Actual Units]
+)
+
+Yield % =
+DIVIDE(
+    [Good Units],
+    [Total Actual Units]
+)
+
+Total Energy KWh =
+SUM(FactProduction[EnergyKWh])
+
+Energy per Good Unit =
+DIVIDE(
+    [Total Energy KWh],
+    [Good Units]
+)
+
+Records Analysed =
+COUNTROWS(FactProduction)
+
+Lines Analysed =
+DISTINCTCOUNT(FactProduction[LineKey])
+
+Previous Month Actual Units =
+CALCULATE(
+    [Total Actual Units],
+    DATEADD(DimDate[Date], -1, MONTH)
+)
+
+Month-over-Month Change % =
+DIVIDE(
+    [Total Actual Units] - [Previous Month Actual Units],
+    [Previous Month Actual Units]
+)

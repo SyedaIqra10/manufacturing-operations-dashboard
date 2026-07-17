@@ -1,0 +1,361 @@
+RecordID,Date,Shift,Line,Product,PlannedUnits,ActualUnits,DowntimeMinutes,Defects,EnergyKWh,OperatorTeam,DowntimeCause,QualityStatus,Comment
+1,2026-01-01,Day,Line A,NMC-1,1011,986,0,17,583.5,Team North,None,Pass,
+2,2026-01-01,Night,Line A,NMC-1,985,888,0,19,530.9,Team East,None,Pass,
+3,2026-01-01,Day,Line B,NMC-1,1071,1037,0,15,680.3,Team East,None,Pass,
+4,2026-01-01,Night,Line B,Copper,1000,750,102,13,610.4,Team West,Sensor fault,Pass,Sensor fault affected output
+5,2026-01-01,Day,Line C,Lithium,1083,1004,0,27,704.2,Team West,None,Pass,
+6,2026-01-01,Night,Line C,Copper,1118,1083,0,15,707.0,Team South,None,Pass,
+7,2026-01-02,Day,Line A,Copper,1010,792,107,13,621.8,Team East,Material shortage,Pass,Material shortage affected output
+8,2026-01-02,Night,Line A,Copper,920,792,40,12,543.8,Team West,Changeover,Pass,Changeover affected output
+9,2026-01-02,Day,Line B,NMC-2,1020,954,0,17,630.5,Team West,None,Pass,
+10,2026-01-02,Night,Line B,NMC-2,1048,881,56,32,634.9,Team South,Cleaning,Review,Cleaning affected output
+11,2026-01-02,Day,Line C,NMC-2,1111,987,29,27,695.5,Team South,Changeover,Pass,Changeover affected output
+12,2026-01-02,Night,Line C,Lithium,1122,850,95,19,710.9,Team North,Quality hold,Pass,Quality hold affected output
+13,2026-01-03,Day,Line A,Lithium,948,889,0,11,557.1,Team West,None,Pass,
+14,2026-01-03,Night,Line A,NMC-1,956,931,0,14,577.9,Team South,None,Pass,
+15,2026-01-03,Day,Line B,Lithium,1006,882,54,19,618.3,Team South,Changeover,Pass,Changeover affected output
+16,2026-01-03,Night,Line B,NMC-1,1056,706,150,9,672.6,Team North,Operator availability,Pass,Operator availability affected output
+17,2026-01-03,Day,Line C,NMC-2,1084,783,152,17,730.8,Team North,Sensor fault,Pass,Sensor fault affected output
+18,2026-01-03,Night,Line C,NMC-2,1108,1057,0,16,734.1,Team East,None,Pass,
+19,2026-01-04,Day,Line A,NMC-2,994,646,175,7,621.2,Team South,Quality hold,Pass,Quality hold affected output
+20,2026-01-04,Night,Line A,Lithium,979,703,150,7,652.8,Team North,Operator availability,Pass,Operator availability affected output
+21,2026-01-04,Day,Line B,NMC-2,1002,949,0,30,598.6,Team North,None,Review,
+22,2026-01-04,Night,Line B,NMC-2,1052,941,36,17,684.2,Team East,Quality hold,Pass,Quality hold affected output
+23,2026-01-04,Day,Line C,NMC-2,1086,732,155,9,747.3,Team East,Sensor fault,Pass,Sensor fault affected output
+24,2026-01-04,Night,Line C,Lithium,1089,1034,0,21,694.3,Team West,None,Pass,
+25,2026-01-05,Day,Line A,NMC-1,945,873,0,23,547.5,Team North,None,Pass,
+26,2026-01-05,Night,Line A,Copper,919,796,30,15,563.9,Team East,Sensor fault,Pass,Sensor fault affected output
+27,2026-01-05,Day,Line B,Lithium,1009,834,86,17,693.0,Team East,Maintenance,Pass,Maintenance affected output
+28,2026-01-05,Night,Line B,Lithium,1011,723,119,17,608.3,Team West,Cleaning,Pass,Cleaning affected output
+29,2026-01-05,Day,Line C,NMC-1,1115,1064,0,21,757.4,Team West,None,Pass,
+30,2026-01-05,Night,Line C,NMC-2,1057,978,0,11,690.4,Team South,None,Pass,
+31,2026-01-06,Day,Line A,NMC-1,954,909,0,11,546.1,Team East,None,Pass,
+32,2026-01-06,Night,Line A,NMC-1,966,626,155,12,615.8,Team West,Changeover,Pass,Changeover affected output
+33,2026-01-06,Day,Line B,NMC-1,1011,816,75,12,628.5,Team West,Quality hold,Pass,Quality hold affected output
+34,2026-01-06,Night,Line B,Lithium,1001,974,0,19,616.7,Team South,None,Pass,
+35,2026-01-06,Day,Line C,NMC-2,1106,1096,0,33,760.6,Team South,None,Review,
+36,2026-01-06,Night,Line C,NMC-1,1074,1044,0,22,715.5,Team North,None,Pass,
+37,2026-01-07,Day,Line A,NMC-1,970,934,0,4,555.1,Team West,None,Pass,
+38,2026-01-07,Night,Line A,Lithium,933,844,0,14,548.6,Team South,None,Pass,
+39,2026-01-07,Day,Line B,Copper,1015,681,160,8,661.0,Team South,Quality hold,Pass,Quality hold affected output
+40,2026-01-07,Night,Line B,Lithium,1013,966,0,14,609.6,Team North,None,Pass,
+41,2026-01-07,Day,Line C,NMC-1,1086,871,91,32,685.3,Team North,Sensor fault,Review,Sensor fault affected output
+42,2026-01-07,Night,Line C,NMC-1,1059,720,144,10,721.5,Team East,Maintenance,Pass,Maintenance affected output
+43,2026-01-08,Day,Line A,NMC-1,961,895,0,21,562.7,Team South,None,Pass,
+44,2026-01-08,Night,Line A,NMC-2,995,814,91,6,604.3,Team North,Changeover,Pass,Changeover affected output
+45,2026-01-08,Day,Line B,Copper,1033,958,0,14,630.0,Team North,None,Pass,
+46,2026-01-08,Night,Line B,NMC-1,1006,806,82,14,621.3,Team East,Sensor fault,Pass,Sensor fault affected output
+47,2026-01-08,Day,Line C,NMC-2,1081,844,85,16,726.5,Team East,Sensor fault,Pass,Sensor fault affected output
+48,2026-01-08,Night,Line C,NMC-2,1106,813,124,20,699.3,Team West,Material shortage,Pass,Material shortage affected output
+49,2026-01-09,Day,Line A,Copper,999,946,0,10,554.4,Team North,None,Pass,
+50,2026-01-09,Night,Line A,Copper,915,766,68,11,581.8,Team East,Quality hold,Pass,Quality hold affected output
+51,2026-01-09,Day,Line B,NMC-2,1071,851,119,16,701.3,Team East,Quality hold,Pass,Quality hold affected output
+52,2026-01-09,Night,Line B,Lithium,1002,880,21,3,631.1,Team West,Quality hold,Pass,Quality hold affected output
+53,2026-01-09,Day,Line C,Lithium,1155,935,78,21,771.1,Team West,Changeover,Pass,Changeover affected output
+54,2026-01-09,Night,Line C,NMC-2,1078,1044,0,19,699.4,Team South,None,Pass,
+55,2026-01-10,Day,Line A,Copper,958,895,0,10,587.6,Team East,None,Pass,
+56,2026-01-10,Night,Line A,Copper,954,721,117,21,634.9,Team West,Sensor fault,Pass,Sensor fault affected output
+57,2026-01-10,Day,Line B,NMC-1,1003,995,0,27,630.3,Team West,None,Pass,
+58,2026-01-10,Night,Line B,NMC-1,1056,1008,0,36,642.2,Team South,None,Review,
+59,2026-01-10,Day,Line C,NMC-2,1119,933,63,20,752.4,Team South,Quality hold,Pass,Quality hold affected output
+60,2026-01-10,Night,Line C,Copper,1096,1064,0,22,753.0,Team North,None,Pass,
+61,2026-01-11,Day,Line A,NMC-2,1014,817,91,12,647.7,Team West,Changeover,Pass,Changeover affected output
+62,2026-01-11,Night,Line A,NMC-2,934,906,0,11,574.1,Team South,None,Pass,
+63,2026-01-11,Day,Line B,Copper,1078,824,118,21,695.9,Team South,Material shortage,Pass,Material shortage affected output
+64,2026-01-11,Night,Line B,NMC-2,1039,987,0,19,642.3,Team North,None,Pass,
+65,2026-01-11,Day,Line C,NMC-2,1154,1106,0,19,774.4,Team North,None,Pass,
+66,2026-01-11,Night,Line C,NMC-2,1089,996,0,17,644.0,Team East,None,Pass,
+67,2026-01-12,Day,Line A,Lithium,990,890,33,22,613.3,Team South,Material shortage,Pass,Material shortage affected output
+68,2026-01-12,Night,Line A,NMC-1,973,886,0,10,562.5,Team North,None,Pass,
+69,2026-01-12,Day,Line B,NMC-1,1054,1033,0,17,675.5,Team North,None,Pass,
+70,2026-01-12,Night,Line B,Copper,1038,970,0,12,632.7,Team East,None,Pass,
+71,2026-01-12,Day,Line C,Lithium,1126,801,144,22,722.4,Team East,Material shortage,Pass,Material shortage affected output
+72,2026-01-12,Night,Line C,Lithium,1107,1016,0,18,700.5,Team West,None,Pass,
+73,2026-01-13,Day,Line A,NMC-1,1010,962,0,16,584.9,Team North,None,Pass,
+74,2026-01-13,Night,Line A,NMC-2,927,860,0,11,508.9,Team East,None,Pass,
+75,2026-01-13,Day,Line B,Lithium,1008,952,0,16,642.1,Team East,None,Pass,
+76,2026-01-13,Night,Line B,Lithium,1054,981,20,20,684.2,Team West,Quality hold,Pass,Quality hold affected output
+77,2026-01-13,Day,Line C,Lithium,1131,1070,0,23,759.3,Team West,None,Pass,
+78,2026-01-13,Night,Line C,Lithium,1118,786,154,6,777.9,Team South,Cleaning,Pass,Cleaning affected output
+79,2026-01-14,Day,Line A,NMC-2,958,916,0,9,588.8,Team East,None,Pass,
+80,2026-01-14,Night,Line A,NMC-1,969,629,174,15,662.1,Team West,Quality hold,Pass,Quality hold affected output
+81,2026-01-14,Day,Line B,Lithium,1010,912,49,20,649.3,Team West,Sensor fault,Pass,Sensor fault affected output
+82,2026-01-14,Night,Line B,Lithium,1021,986,0,24,625.4,Team South,None,Pass,
+83,2026-01-14,Day,Line C,NMC-1,1102,767,135,3,700.1,Team South,Changeover,Pass,Changeover affected output
+84,2026-01-14,Night,Line C,NMC-1,1133,1022,0,14,677.3,Team North,None,Pass,
+85,2026-01-15,Day,Line A,Copper,1009,937,0,12,561.2,Team West,None,Pass,
+86,2026-01-15,Night,Line A,NMC-1,957,904,0,9,577.8,Team South,None,Pass,
+87,2026-01-15,Day,Line B,Lithium,1020,911,42,25,679.5,Team South,Operator availability,Pass,Operator availability affected output
+88,2026-01-15,Night,Line B,NMC-2,1030,821,65,13,638.0,Team North,Quality hold,Pass,Quality hold affected output
+89,2026-01-15,Day,Line C,NMC-1,1083,899,92,17,774.0,Team North,Sensor fault,Pass,Sensor fault affected output
+90,2026-01-15,Night,Line C,NMC-1,1094,791,109,15,700.8,Team East,Maintenance,Pass,Maintenance affected output
+91,2026-01-16,Day,Line A,NMC-2,983,867,42,7,593.5,Team South,Changeover,Pass,Changeover affected output
+92,2026-01-16,Night,Line A,Lithium,965,906,0,26,572.3,Team North,None,Pass,
+93,2026-01-16,Day,Line B,NMC-1,1059,1032,0,19,694.0,Team North,None,Pass,
+94,2026-01-16,Night,Line B,Lithium,1015,840,77,28,658.7,Team East,Quality hold,Review,Quality hold affected output
+95,2026-01-16,Day,Line C,Copper,1113,1094,0,26,764.8,Team East,None,Pass,
+96,2026-01-16,Night,Line C,NMC-2,1085,868,85,22,710.4,Team West,Quality hold,Pass,Quality hold affected output
+97,2026-01-17,Day,Line A,Lithium,940,893,0,11,552.0,Team North,None,Pass,
+98,2026-01-17,Night,Line A,NMC-2,967,830,38,13,561.1,Team East,Changeover,Pass,Changeover affected output
+99,2026-01-17,Day,Line B,Copper,1039,804,109,10,692.4,Team East,Sensor fault,Pass,Sensor fault affected output
+100,2026-01-17,Night,Line B,NMC-2,1025,802,84,14,620.0,Team West,Sensor fault,Pass,Sensor fault affected output
+101,2026-01-17,Day,Line C,Lithium,1110,1065,0,23,704.3,Team West,None,Pass,
+102,2026-01-17,Night,Line C,NMC-2,1085,755,149,13,755.6,Team South,Cleaning,Pass,Cleaning affected output
+103,2026-01-18,Day,Line A,NMC-1,967,902,0,24,543.4,Team East,None,Pass,
+104,2026-01-18,Night,Line A,Lithium,980,951,0,17,599.3,Team West,None,Pass,
+105,2026-01-18,Day,Line B,Copper,1013,681,161,9,700.6,Team West,Quality hold,Pass,Quality hold affected output
+106,2026-01-18,Night,Line B,NMC-1,1041,942,0,19,611.7,Team South,None,Pass,
+107,2026-01-18,Day,Line C,Lithium,1089,1047,0,15,685.3,Team South,None,Pass,
+108,2026-01-18,Night,Line C,Lithium,1127,708,173,30,725.2,Team North,Material shortage,Review,Material shortage affected output
+109,2026-01-19,Day,Line A,NMC-1,986,950,0,9,558.2,Team West,None,Pass,
+110,2026-01-19,Night,Line A,NMC-2,936,760,82,16,562.0,Team South,Material shortage,Pass,Material shortage affected output
+111,2026-01-19,Day,Line B,NMC-2,1070,984,0,10,625.0,Team South,None,Pass,
+112,2026-01-19,Night,Line B,Copper,1016,697,131,15,617.8,Team North,Sensor fault,Pass,Sensor fault affected output
+113,2026-01-19,Day,Line C,NMC-2,1150,970,65,11,779.2,Team North,Material shortage,Pass,Material shortage affected output
+114,2026-01-19,Night,Line C,Copper,1059,1016,0,19,697.5,Team East,None,Pass,
+115,2026-01-20,Day,Line A,Lithium,986,958,0,12,594.0,Team South,None,Pass,
+116,2026-01-20,Night,Line A,Copper,966,872,0,3,535.9,Team North,None,Pass,
+117,2026-01-20,Day,Line B,NMC-1,1077,998,0,32,654.0,Team North,None,Review,
+118,2026-01-20,Night,Line B,Copper,1014,848,59,14,644.4,Team East,Material shortage,Pass,Material shortage affected output
+119,2026-01-20,Day,Line C,Copper,1093,828,126,15,728.8,Team East,Operator availability,Pass,Operator availability affected output
+120,2026-01-20,Night,Line C,Copper,1091,907,56,20,708.7,Team West,Sensor fault,Pass,Sensor fault affected output
+121,2026-01-21,Day,Line A,Lithium,1014,673,155,15,607.4,Team North,Quality hold,Pass,Quality hold affected output
+122,2026-01-21,Night,Line A,Lithium,975,901,15,18,582.6,Team East,Changeover,Pass,Changeover affected output
+123,2026-01-21,Day,Line B,NMC-2,1006,952,0,19,637.0,Team East,None,Pass,
+124,2026-01-21,Night,Line B,NMC-1,1014,797,88,8,655.1,Team West,Maintenance,Pass,Maintenance affected output
+125,2026-01-21,Day,Line C,Lithium,1073,747,170,15,711.9,Team West,Operator availability,Pass,Operator availability affected output
+126,2026-01-21,Night,Line C,NMC-1,1061,1021,0,16,667.2,Team South,None,Pass,
+127,2026-01-22,Day,Line A,Lithium,1012,762,142,11,665.3,Team East,Changeover,Pass,Changeover affected output
+128,2026-01-22,Night,Line A,NMC-2,970,913,0,26,557.9,Team West,None,Pass,
+129,2026-01-22,Day,Line B,NMC-1,1008,987,0,5,642.1,Team West,None,Pass,
+130,2026-01-22,Night,Line B,NMC-2,1016,679,165,19,683.5,Team South,Cleaning,Pass,Cleaning affected output
+131,2026-01-22,Day,Line C,NMC-2,1127,871,103,19,766.8,Team South,Maintenance,Pass,Maintenance affected output
+132,2026-01-22,Night,Line C,Copper,1080,908,74,13,714.8,Team North,Material shortage,Pass,Material shortage affected output
+133,2026-01-23,Day,Line A,Lithium,990,754,112,8,657.9,Team West,Sensor fault,Pass,Sensor fault affected output
+134,2026-01-23,Night,Line A,NMC-1,914,888,0,6,538.8,Team South,None,Pass,
+135,2026-01-23,Day,Line B,NMC-2,1056,1043,0,24,703.9,Team South,None,Pass,
+136,2026-01-23,Night,Line B,NMC-1,989,780,82,15,635.3,Team North,Maintenance,Pass,Maintenance affected output
+137,2026-01-23,Day,Line C,NMC-1,1112,774,151,13,755.9,Team North,Changeover,Pass,Changeover affected output
+138,2026-01-23,Night,Line C,NMC-2,1129,1069,0,34,756.4,Team East,None,Review,
+139,2026-01-24,Day,Line A,Copper,941,872,0,7,536.7,Team South,None,Pass,
+140,2026-01-24,Night,Line A,Copper,913,876,0,6,528.7,Team North,None,Pass,
+141,2026-01-24,Day,Line B,NMC-1,1055,1012,0,8,634.7,Team North,None,Pass,
+142,2026-01-24,Night,Line B,NMC-2,1058,701,173,10,697.7,Team East,Quality hold,Pass,Quality hold affected output
+143,2026-01-24,Day,Line C,Copper,1099,902,80,13,722.9,Team East,Maintenance,Pass,Maintenance affected output
+144,2026-01-24,Night,Line C,Copper,1119,1044,0,9,699.1,Team West,None,Pass,
+145,2026-01-25,Day,Line A,NMC-1,1011,831,79,7,650.6,Team North,Operator availability,Pass,Operator availability affected output
+146,2026-01-25,Night,Line A,Copper,940,871,0,37,525.7,Team East,None,Review,
+147,2026-01-25,Day,Line B,NMC-1,1002,748,116,7,665.7,Team East,Operator availability,Pass,Operator availability affected output
+148,2026-01-25,Night,Line B,Copper,1057,857,88,13,661.4,Team West,Cleaning,Pass,Cleaning affected output
+149,2026-01-25,Day,Line C,NMC-2,1098,714,173,16,740.4,Team West,Sensor fault,Pass,Sensor fault affected output
+150,2026-01-25,Night,Line C,Lithium,1130,1070,0,10,695.4,Team South,None,Pass,
+151,2026-01-26,Day,Line A,NMC-2,934,790,48,11,534.3,Team East,Material shortage,Pass,Material shortage affected output
+152,2026-01-26,Night,Line A,NMC-2,979,743,108,21,640.8,Team West,Quality hold,Pass,Quality hold affected output
+153,2026-01-26,Day,Line B,Lithium,1032,786,138,12,725.4,Team West,Quality hold,Pass,Quality hold affected output
+154,2026-01-26,Night,Line B,Lithium,989,961,0,32,649.9,Team South,None,Review,
+155,2026-01-26,Day,Line C,Copper,1141,1117,0,34,756.4,Team South,None,Review,
+156,2026-01-26,Night,Line C,NMC-2,1124,1065,0,24,715.2,Team North,None,Pass,
+157,2026-01-27,Day,Line A,NMC-1,990,976,0,3,585.6,Team West,None,Pass,
+158,2026-01-27,Night,Line A,NMC-1,991,788,92,9,590.5,Team South,Changeover,Pass,Changeover affected output
+159,2026-01-27,Day,Line B,Lithium,1004,960,0,30,598.5,Team South,None,Review,
+160,2026-01-27,Night,Line B,NMC-2,1027,694,153,19,682.3,Team North,Sensor fault,Pass,Sensor fault affected output
+161,2026-01-27,Day,Line C,NMC-2,1123,822,140,22,768.3,Team North,Sensor fault,Pass,Sensor fault affected output
+162,2026-01-27,Night,Line C,Copper,1106,1014,0,20,679.9,Team East,None,Pass,
+163,2026-01-28,Day,Line A,Lithium,999,646,180,9,626.1,Team South,Quality hold,Pass,Quality hold affected output
+164,2026-01-28,Night,Line A,NMC-1,921,598,179,12,654.3,Team North,Sensor fault,Pass,Sensor fault affected output
+165,2026-01-28,Day,Line B,NMC-2,1042,968,0,17,647.8,Team North,None,Pass,
+166,2026-01-28,Night,Line B,NMC-2,1055,1018,0,19,649.7,Team East,None,Pass,
+167,2026-01-28,Day,Line C,NMC-2,1146,1128,0,27,749.6,Team East,None,Pass,
+168,2026-01-28,Night,Line C,NMC-2,1064,930,21,23,651.9,Team West,Sensor fault,Pass,Sensor fault affected output
+169,2026-01-29,Day,Line A,NMC-1,1005,937,0,27,582.8,Team North,None,Pass,
+170,2026-01-29,Night,Line A,Lithium,970,899,0,19,563.9,Team East,None,Pass,
+171,2026-01-29,Day,Line B,Copper,1064,1027,0,18,678.7,Team East,None,Pass,
+172,2026-01-29,Night,Line B,Lithium,1038,900,22,4,614.3,Team West,Sensor fault,Pass,Sensor fault affected output
+173,2026-01-29,Day,Line C,NMC-2,1124,831,140,6,748.6,Team West,Sensor fault,Pass,Sensor fault affected output
+174,2026-01-29,Night,Line C,Copper,1058,1001,0,27,686.7,Team South,None,Pass,
+175,2026-01-30,Day,Line A,NMC-1,978,676,150,7,649.6,Team East,Operator availability,Pass,Operator availability affected output
+176,2026-01-30,Night,Line A,Lithium,993,689,156,12,625.6,Team West,Sensor fault,Pass,Sensor fault affected output
+177,2026-01-30,Day,Line B,Copper,1029,1010,0,11,643.4,Team West,None,Pass,
+178,2026-01-30,Night,Line B,Lithium,1065,1034,0,27,685.2,Team South,None,Pass,
+179,2026-01-30,Day,Line C,NMC-2,1078,998,0,11,669.7,Team South,None,Pass,
+180,2026-01-30,Night,Line C,NMC-1,1121,1089,0,29,744.8,Team North,None,Pass,
+181,2026-01-31,Day,Line A,Copper,982,952,0,17,605.7,Team West,None,Pass,
+182,2026-01-31,Night,Line A,NMC-2,986,895,0,3,555.4,Team South,None,Pass,
+183,2026-01-31,Day,Line B,NMC-2,1084,949,42,15,660.1,Team South,Maintenance,Pass,Maintenance affected output
+184,2026-01-31,Night,Line B,NMC-1,1034,678,174,12,694.3,Team North,Changeover,Pass,Changeover affected output
+185,2026-01-31,Day,Line C,Copper,1147,899,83,18,757.0,Team North,Quality hold,Pass,Quality hold affected output
+186,2026-01-31,Night,Line C,NMC-1,1050,956,0,32,661.1,Team East,None,Review,
+187,2026-02-01,Day,Line A,NMC-2,948,843,22,9,550.2,Team South,Cleaning,Pass,Cleaning affected output
+188,2026-02-01,Night,Line A,NMC-1,957,884,0,14,579.0,Team North,None,Pass,
+189,2026-02-01,Day,Line B,Lithium,1006,982,0,22,634.3,Team North,None,Pass,
+190,2026-02-01,Night,Line B,NMC-1,1042,749,121,15,674.1,Team East,Material shortage,Pass,Material shortage affected output
+191,2026-02-01,Day,Line C,NMC-1,1114,1048,0,19,724.3,Team East,None,Pass,
+192,2026-02-01,Night,Line C,Copper,1078,1018,0,14,657.8,Team West,None,Pass,
+193,2026-02-02,Day,Line A,NMC-2,957,773,80,18,586.4,Team North,Cleaning,Pass,Cleaning affected output
+194,2026-02-02,Night,Line A,Copper,958,781,73,18,609.8,Team East,Maintenance,Pass,Maintenance affected output
+195,2026-02-02,Day,Line B,Copper,1009,984,0,12,610.1,Team East,None,Pass,
+196,2026-02-02,Night,Line B,Copper,1053,979,0,22,646.2,Team West,None,Pass,
+197,2026-02-02,Day,Line C,Copper,1084,1075,0,32,728.2,Team West,None,Pass,
+198,2026-02-02,Night,Line C,Lithium,1061,963,0,35,650.3,Team South,None,Review,
+199,2026-02-03,Day,Line A,NMC-1,997,982,0,17,628.4,Team East,None,Pass,
+200,2026-02-03,Night,Line A,Copper,975,671,150,8,654.4,Team West,Sensor fault,Pass,Sensor fault affected output
+201,2026-02-03,Day,Line B,NMC-2,1044,711,180,14,693.0,Team West,Cleaning,Pass,Cleaning affected output
+202,2026-02-03,Night,Line B,Lithium,1063,1032,0,24,679.8,Team South,None,Pass,
+203,2026-02-03,Day,Line C,Copper,1142,863,129,25,801.5,Team South,Cleaning,Pass,Cleaning affected output
+204,2026-02-03,Night,Line C,Copper,1130,1054,0,16,714.5,Team North,None,Pass,
+205,2026-02-04,Day,Line A,Copper,965,755,105,11,584.1,Team West,Material shortage,Pass,Material shortage affected output
+206,2026-02-04,Night,Line A,Lithium,919,811,38,20,556.5,Team South,Sensor fault,Pass,Sensor fault affected output
+207,2026-02-04,Day,Line B,Lithium,1074,979,25,23,658.9,Team South,Material shortage,Pass,Material shortage affected output
+208,2026-02-04,Night,Line B,Copper,1044,944,0,9,585.8,Team North,None,Pass,
+209,2026-02-04,Day,Line C,NMC-2,1080,890,59,14,689.5,Team North,Maintenance,Pass,Maintenance affected output
+210,2026-02-04,Night,Line C,Copper,1096,1009,0,4,679.7,Team East,None,Pass,
+211,2026-02-05,Day,Line A,Lithium,1006,973,0,14,607.3,Team South,None,Pass,
+212,2026-02-05,Night,Line A,NMC-2,946,911,0,21,597.3,Team North,None,Pass,
+213,2026-02-05,Day,Line B,Lithium,1042,1010,0,25,667.4,Team North,None,Pass,
+214,2026-02-05,Night,Line B,Copper,996,859,36,14,600.1,Team East,Material shortage,Pass,Material shortage affected output
+215,2026-02-05,Day,Line C,Copper,1086,737,149,13,676.0,Team East,Sensor fault,Pass,Sensor fault affected output
+216,2026-02-05,Night,Line C,NMC-2,1073,859,102,12,726.0,Team West,Operator availability,Pass,Operator availability affected output
+217,2026-02-06,Day,Line A,NMC-1,947,892,0,17,555.8,Team North,None,Pass,
+218,2026-02-06,Night,Line A,Lithium,994,951,0,9,563.8,Team East,None,Pass,
+219,2026-02-06,Day,Line B,Lithium,1019,1001,0,21,627.2,Team East,None,Pass,
+220,2026-02-06,Night,Line B,Lithium,985,936,0,6,590.0,Team West,None,Pass,
+221,2026-02-06,Day,Line C,Lithium,1148,1120,0,15,748.3,Team West,None,Pass,
+222,2026-02-06,Night,Line C,Lithium,1074,1042,0,25,742.5,Team South,None,Pass,
+223,2026-02-07,Day,Line A,NMC-2,966,696,143,21,652.8,Team East,Cleaning,Review,Cleaning affected output
+224,2026-02-07,Night,Line A,NMC-1,942,881,0,13,537.2,Team West,None,Pass,
+225,2026-02-07,Day,Line B,Lithium,1066,832,87,20,663.5,Team West,Changeover,Pass,Changeover affected output
+226,2026-02-07,Night,Line B,NMC-1,991,835,71,22,669.1,Team South,Quality hold,Pass,Quality hold affected output
+227,2026-02-07,Day,Line C,NMC-1,1123,1075,0,25,722.2,Team South,None,Pass,
+228,2026-02-07,Night,Line C,Copper,1090,864,100,38,702.2,Team North,Quality hold,Review,Quality hold affected output
+229,2026-02-08,Day,Line A,NMC-1,990,884,50,7,646.5,Team West,Sensor fault,Pass,Sensor fault affected output
+230,2026-02-08,Night,Line A,Lithium,942,858,0,17,562.8,Team South,None,Pass,
+231,2026-02-08,Day,Line B,Lithium,1014,829,75,22,664.4,Team South,Cleaning,Pass,Cleaning affected output
+232,2026-02-08,Night,Line B,NMC-1,988,956,0,21,628.2,Team North,None,Pass,
+233,2026-02-08,Day,Line C,Lithium,1150,974,76,21,758.4,Team North,Maintenance,Pass,Maintenance affected output
+234,2026-02-08,Night,Line C,NMC-1,1073,943,36,21,681.9,Team East,Sensor fault,Pass,Sensor fault affected output
+235,2026-02-09,Day,Line A,NMC-1,979,904,26,21,563.0,Team South,Quality hold,Pass,Quality hold affected output
+236,2026-02-09,Night,Line A,Copper,954,905,0,15,533.4,Team North,None,Pass,
+237,2026-02-09,Day,Line B,Lithium,1017,977,0,21,654.6,Team North,None,Pass,
+238,2026-02-09,Night,Line B,Lithium,1041,856,49,13,644.3,Team East,Sensor fault,Pass,Sensor fault affected output
+239,2026-02-09,Day,Line C,Lithium,1074,991,0,22,704.2,Team East,None,Pass,
+240,2026-02-09,Night,Line C,Copper,1119,1025,24,24,709.0,Team West,Maintenance,Pass,Maintenance affected output
+241,2026-02-10,Day,Line A,Lithium,936,725,99,14,581.1,Team North,Changeover,Pass,Changeover affected output
+242,2026-02-10,Night,Line A,Copper,959,876,0,9,556.6,Team East,None,Pass,
+243,2026-02-10,Day,Line B,NMC-2,1066,987,0,13,676.2,Team East,None,Pass,
+244,2026-02-10,Night,Line B,Copper,1049,952,0,22,606.8,Team West,None,Pass,
+245,2026-02-10,Day,Line C,Copper,1109,1079,0,27,730.0,Team West,None,Pass,
+246,2026-02-10,Night,Line C,NMC-1,1128,909,85,25,757.5,Team South,Operator availability,Pass,Operator availability affected output
+247,2026-02-11,Day,Line A,NMC-2,939,704,118,15,633.4,Team East,Sensor fault,Pass,Sensor fault affected output
+248,2026-02-11,Night,Line A,Copper,987,681,127,5,569.7,Team West,Sensor fault,Pass,Sensor fault affected output
+249,2026-02-11,Day,Line B,Copper,1046,1006,0,11,685.3,Team West,None,Pass,
+250,2026-02-11,Night,Line B,Copper,1036,665,161,8,648.3,Team South,Cleaning,Pass,Cleaning affected output
+251,2026-02-11,Day,Line C,NMC-1,1153,1143,0,30,778.5,Team South,None,Pass,
+252,2026-02-11,Night,Line C,Lithium,1083,759,129,17,704.6,Team North,Cleaning,Pass,Cleaning affected output
+253,2026-02-12,Day,Line A,NMC-1,955,939,0,3,578.3,Team West,None,Pass,
+254,2026-02-12,Night,Line A,Copper,950,845,31,18,552.6,Team South,Sensor fault,Pass,Sensor fault affected output
+255,2026-02-12,Day,Line B,NMC-2,1020,649,178,10,705.0,Team South,Cleaning,Pass,Cleaning affected output
+256,2026-02-12,Night,Line B,Lithium,1010,900,21,21,619.5,Team North,Changeover,Pass,Changeover affected output
+257,2026-02-12,Day,Line C,Lithium,1140,1124,0,31,779.5,Team North,None,Pass,
+258,2026-02-12,Night,Line C,NMC-2,1117,1039,0,25,711.8,Team East,None,Pass,
+259,2026-02-13,Day,Line A,NMC-2,970,716,130,10,649.0,Team South,Sensor fault,Pass,Sensor fault affected output
+260,2026-02-13,Night,Line A,NMC-1,926,896,0,15,524.4,Team North,None,Pass,
+261,2026-02-13,Day,Line B,Copper,1066,993,0,15,634.7,Team North,None,Pass,
+262,2026-02-13,Night,Line B,NMC-2,990,938,0,28,613.3,Team East,None,Pass,
+263,2026-02-13,Day,Line C,NMC-2,1150,1104,0,19,781.6,Team East,None,Pass,
+264,2026-02-13,Night,Line C,NMC-1,1071,689,169,15,734.8,Team West,Sensor fault,Pass,Sensor fault affected output
+265,2026-02-14,Day,Line A,Lithium,933,924,0,17,552.6,Team North,None,Pass,
+266,2026-02-14,Night,Line A,Copper,989,721,142,9,649.0,Team East,Sensor fault,Pass,Sensor fault affected output
+267,2026-02-14,Day,Line B,NMC-2,1061,1040,0,14,689.2,Team East,None,Pass,
+268,2026-02-14,Night,Line B,NMC-2,1036,968,0,23,618.0,Team West,None,Pass,
+269,2026-02-14,Day,Line C,Copper,1110,904,96,30,723.3,Team West,Changeover,Review,Changeover affected output
+270,2026-02-14,Night,Line C,Lithium,1115,845,96,6,682.6,Team South,Material shortage,Pass,Material shortage affected output
+271,2026-02-15,Day,Line A,NMC-2,961,887,0,27,544.2,Team East,None,Review,
+272,2026-02-15,Night,Line A,Lithium,951,718,95,9,554.3,Team West,Quality hold,Pass,Quality hold affected output
+273,2026-02-15,Day,Line B,NMC-2,1063,728,142,20,704.7,Team West,Quality hold,Pass,Quality hold affected output
+274,2026-02-15,Night,Line B,Lithium,1054,952,0,16,618.4,Team South,None,Pass,
+275,2026-02-15,Day,Line C,Copper,1106,975,42,29,740.3,Team South,Maintenance,Pass,Maintenance affected output
+276,2026-02-15,Night,Line C,Copper,1055,994,0,14,654.5,Team North,None,Pass,
+277,2026-02-16,Day,Line A,NMC-1,939,895,0,4,563.5,Team West,None,Pass,
+278,2026-02-16,Night,Line A,Copper,926,681,115,9,617.3,Team South,Operator availability,Pass,Operator availability affected output
+279,2026-02-16,Day,Line B,Copper,1018,975,0,17,608.3,Team South,None,Pass,
+280,2026-02-16,Night,Line B,Copper,1040,891,53,17,654.4,Team North,Maintenance,Pass,Maintenance affected output
+281,2026-02-16,Day,Line C,Lithium,1148,1089,0,13,747.1,Team North,None,Pass,
+282,2026-02-16,Night,Line C,NMC-1,1122,1078,0,14,723.8,Team East,None,Pass,
+283,2026-02-17,Day,Line A,NMC-2,983,617,176,2,648.7,Team South,Material shortage,Pass,Material shortage affected output
+284,2026-02-17,Night,Line A,Lithium,916,771,58,16,574.7,Team North,Material shortage,Pass,Material shortage affected output
+285,2026-02-17,Day,Line B,Copper,1018,808,77,18,599.3,Team North,Changeover,Pass,Changeover affected output
+286,2026-02-17,Night,Line B,Lithium,1033,983,0,18,632.7,Team East,None,Pass,
+287,2026-02-17,Day,Line C,Copper,1077,743,147,12,712.8,Team East,Sensor fault,Pass,Sensor fault affected output
+288,2026-02-17,Night,Line C,Copper,1072,722,151,22,692.2,Team West,Maintenance,Review,Maintenance affected output
+289,2026-02-18,Day,Line A,Copper,1008,817,78,10,649.5,Team North,Maintenance,Pass,Maintenance affected output
+290,2026-02-18,Night,Line A,Copper,936,646,140,21,585.9,Team East,Sensor fault,Review,Sensor fault affected output
+291,2026-02-18,Day,Line B,NMC-2,1036,1005,0,5,675.5,Team East,None,Pass,
+292,2026-02-18,Night,Line B,Lithium,1017,988,0,33,612.7,Team West,None,Review,
+293,2026-02-18,Day,Line C,Copper,1153,1102,0,27,779.7,Team West,None,Pass,
+294,2026-02-18,Night,Line C,NMC-1,1067,1019,0,30,674.7,Team South,None,Pass,
+295,2026-02-19,Day,Line A,NMC-1,1015,860,72,21,649.2,Team East,Quality hold,Pass,Quality hold affected output
+296,2026-02-19,Night,Line A,Lithium,927,872,0,17,570.7,Team West,None,Pass,
+297,2026-02-19,Day,Line B,NMC-1,1083,789,136,20,690.7,Team West,Quality hold,Pass,Quality hold affected output
+298,2026-02-19,Night,Line B,NMC-1,991,809,74,30,645.1,Team South,Sensor fault,Review,Sensor fault affected output
+299,2026-02-19,Day,Line C,Lithium,1092,1073,0,25,753.2,Team South,None,Pass,
+300,2026-02-19,Night,Line C,NMC-1,1073,877,89,18,686.6,Team North,Quality hold,Pass,Quality hold affected output
+301,2026-02-20,Day,Line A,Lithium,972,966,0,9,629.6,Team West,None,Pass,
+302,2026-02-20,Night,Line A,Lithium,944,857,0,13,507.7,Team South,None,Pass,
+303,2026-02-20,Day,Line B,NMC-2,1082,1010,0,19,661.2,Team South,None,Pass,
+304,2026-02-20,Night,Line B,Copper,1002,671,178,5,708.2,Team North,Material shortage,Pass,Material shortage affected output
+305,2026-02-20,Day,Line C,NMC-1,1081,1002,0,29,711.9,Team North,None,Pass,
+306,2026-02-20,Night,Line C,Copper,1083,1010,0,21,670.5,Team East,None,Pass,
+307,2026-02-21,Day,Line A,NMC-1,968,631,161,7,586.0,Team South,Material shortage,Pass,Material shortage affected output
+308,2026-02-21,Night,Line A,Copper,969,901,0,8,558.8,Team North,None,Pass,
+309,2026-02-21,Day,Line B,Lithium,1015,809,90,18,650.3,Team North,Sensor fault,Pass,Sensor fault affected output
+310,2026-02-21,Night,Line B,NMC-2,1057,1006,0,37,682.8,Team East,None,Review,
+311,2026-02-21,Day,Line C,NMC-1,1101,778,167,22,777.1,Team East,Sensor fault,Pass,Sensor fault affected output
+312,2026-02-21,Night,Line C,NMC-2,1122,1079,0,27,761.9,Team West,None,Pass,
+313,2026-02-22,Day,Line A,Lithium,1003,852,57,12,587.4,Team North,Maintenance,Pass,Maintenance affected output
+314,2026-02-22,Night,Line A,Lithium,921,686,129,12,602.7,Team East,Quality hold,Pass,Quality hold affected output
+315,2026-02-22,Day,Line B,NMC-1,1058,731,158,17,689.1,Team East,Material shortage,Pass,Material shortage affected output
+316,2026-02-22,Night,Line B,NMC-1,1007,894,26,8,631.5,Team West,Material shortage,Pass,Material shortage affected output
+317,2026-02-22,Day,Line C,Lithium,1078,751,135,8,718.3,Team West,Operator availability,Pass,Operator availability affected output
+318,2026-02-22,Night,Line C,Lithium,1097,819,112,23,742.9,Team South,Operator availability,Pass,Operator availability affected output
+319,2026-02-23,Day,Line A,NMC-1,978,970,0,20,626.6,Team East,None,Pass,
+320,2026-02-23,Night,Line A,NMC-2,932,697,115,10,609.1,Team West,Operator availability,Pass,Operator availability affected output
+321,2026-02-23,Day,Line B,NMC-2,1000,803,91,14,640.9,Team West,Cleaning,Pass,Cleaning affected output
+322,2026-02-23,Night,Line B,NMC-1,1011,839,54,10,651.6,Team South,Maintenance,Pass,Maintenance affected output
+323,2026-02-23,Day,Line C,NMC-1,1074,819,122,29,709.6,Team South,Changeover,Review,Changeover affected output
+324,2026-02-23,Night,Line C,NMC-1,1062,775,129,12,721.8,Team North,Material shortage,Pass,Material shortage affected output
+325,2026-02-24,Day,Line A,NMC-2,961,728,117,4,634.5,Team West,Cleaning,Pass,Cleaning affected output
+326,2026-02-24,Night,Line A,Copper,974,816,74,12,625.7,Team South,Operator availability,Pass,Operator availability affected output
+327,2026-02-24,Day,Line B,Lithium,1073,832,97,28,678.1,Team South,Material shortage,Review,Material shortage affected output
+328,2026-02-24,Night,Line B,NMC-2,1018,958,0,5,629.1,Team North,None,Pass,
+329,2026-02-24,Day,Line C,Copper,1150,799,157,30,775.1,Team North,Sensor fault,Review,Sensor fault affected output
+330,2026-02-24,Night,Line C,Lithium,1103,1017,0,19,669.4,Team East,None,Pass,
+331,2026-02-25,Day,Line A,Lithium,960,799,91,18,591.8,Team South,Changeover,Pass,Changeover affected output
+332,2026-02-25,Night,Line A,Copper,963,816,49,19,557.4,Team North,Material shortage,Pass,Material shortage affected output
+333,2026-02-25,Day,Line B,NMC-1,1082,1031,0,14,693.2,Team North,None,Pass,
+334,2026-02-25,Night,Line B,NMC-1,1014,958,0,25,590.5,Team East,None,Pass,
+335,2026-02-25,Day,Line C,Copper,1094,765,165,11,777.1,Team East,Changeover,Pass,Changeover affected output
+336,2026-02-25,Night,Line C,NMC-1,1088,963,18,18,658.3,Team West,Operator availability,Pass,Operator availability affected output
+337,2026-02-26,Day,Line A,Copper,991,684,169,9,648.2,Team North,Quality hold,Pass,Quality hold affected output
+338,2026-02-26,Night,Line A,Lithium,958,715,106,15,581.9,Team East,Maintenance,Pass,Maintenance affected output
+339,2026-02-26,Day,Line B,Copper,1059,1052,0,7,712.8,Team East,None,Pass,
+340,2026-02-26,Night,Line B,NMC-2,1020,961,0,21,605.1,Team West,None,Pass,
+341,2026-02-26,Day,Line C,Copper,1072,1061,0,16,697.1,Team West,None,Pass,
+342,2026-02-26,Night,Line C,Copper,1079,1038,0,19,705.8,Team South,None,Pass,
+343,2026-02-27,Day,Line A,Copper,962,730,140,9,625.4,Team East,Cleaning,Pass,Cleaning affected output
+344,2026-02-27,Night,Line A,NMC-1,931,876,0,10,521.0,Team West,None,Pass,
+345,2026-02-27,Day,Line B,Lithium,1067,1049,0,31,700.4,Team West,None,Pass,
+346,2026-02-27,Night,Line B,NMC-2,997,779,74,12,585.5,Team South,Changeover,Pass,Changeover affected output
+347,2026-02-27,Day,Line C,Lithium,1134,1039,30,17,747.3,Team South,Maintenance,Pass,Maintenance affected output
+348,2026-02-27,Night,Line C,Copper,1052,990,0,13,639.0,Team North,None,Pass,
+349,2026-02-28,Day,Line A,NMC-2,998,924,19,14,630.3,Team West,Operator availability,Pass,Operator availability affected output
+350,2026-02-28,Night,Line A,Copper,923,611,149,6,565.9,Team South,Quality hold,Pass,Quality hold affected output
+351,2026-02-28,Day,Line B,NMC-2,1045,992,0,14,649.4,Team South,None,Pass,
+352,2026-02-28,Night,Line B,NMC-1,1018,906,35,22,663.0,Team North,Sensor fault,Pass,Sensor fault affected output
+353,2026-02-28,Day,Line C,NMC-1,1081,1025,0,12,711.2,Team North,None,Pass,
+354,2026-02-28,Night,Line C,NMC-1,1113,733,180,17,755.0,Team East,Changeover,Pass,Changeover affected output
+355,2026-03-01,Day,Line A,NMC-1,997,811,73,22,603.3,Team South,Quality hold,Pass,Quality hold affected output
+356,2026-03-01,Night,Line A,NMC-1,919,757,86,5,594.2,Team North,Sensor fault,Pass,Sensor fault affected output
+357,2026-03-01,Day,Line B,Lithium,1022,779,95,16,661.8,Team North,Quality hold,Pass,Quality hold affected output
+358,2026-03-01,Night,Line B,Lithium,989,931,0,22,609.8,Team East,None,Pass,
+359,2026-03-01,Day,Line C,Copper,1139,1112,0,39,771.9,Team East,None,Review,
+360,2026-03-01,Night,Line C,Lithium,1056,968,0,36,628.6,Team West,None,Review,
