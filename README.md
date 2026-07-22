@@ -166,4 +166,4 @@ When completed, this repository will contain:
 
 ## Data privacy
 
-This project uses synthetic data only. No internal Northvolt information, confidential employer records, personal data, passwords, or private system screenshots are included.
+This project uses synthetic data only. No internal information, confidential employer records, personal data, passwords, or private system screenshots are included.
